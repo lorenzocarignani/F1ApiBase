@@ -12,7 +12,7 @@ builder.Services.AddSwaggerGen(c =>
 {
     c.SwaggerDoc("v1", new OpenApiInfo 
     { 
-        Title = "F1 API Base", 
+        Title = "F1 API Base",
         Version = "v1",
         Description = "API base para gestión de circuitos y pilotos de Fórmula 1"
     });
